@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Playfair+Display:ital,wght@1,400;1,700&family=DM+Sans:wght@400;700;800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+
+@theme {
+    --color-ammar-olive: #3B4033;
+    --color-ammar-sage: #868962;
+    --color-ammar-cream: #FFFFD6;
+    --color-ammar-gold: #A9AF7E;
+
+    --font-serif: "Cormorant Garamond", serif;
+    --font-sans: "DM Sans", sans-serif;
+}
+
+:root {
+    --bg-color: #383E29;
+    --accent-neon: #FFFFD6;
+    --text-white: #FFFFD6;
+    --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-white);
+    -webkit-font-smoothing: antialiased;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+    /* Offset for sticky headers if any */
+}
+
+/* Custom Utilities from Original CSS */
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 214, 0.1);
+}
+
+.floating-pill-nav .pill-container {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(25px) saturate(180%);
+    border: 1px solid rgba(255, 255, 214, 0.2);
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.4);
+    border-radius: 100px;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pill-cta {
+    background: var(--accent-neon);
+    color: #3B4033;
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 800;
+    padding: 10px 18px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+
+.pill-cta:hover {
+    transform: scale(1.05);
+    background-color: white;
+}
